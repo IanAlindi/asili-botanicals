@@ -21,6 +21,7 @@ The site walks through a single Sahel day. The page colour follows the hour as y
 ```
 index.html        the whole site: markup, styles and script
 assets/img/       photographs (wide photos in 1600, 2560 and 3840 px sizes)
+og.jpg            1200x630 share card shown when the link is posted
 vercel.json       caching for the images
 ```
 
